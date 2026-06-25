@@ -1,0 +1,15 @@
+{
+  "name": "driveease-root",
+  "version": "1.0.0",
+  "description": "DriveEase Vehicle Rental Service Root Configuration",
+  "scripts": {
+    "install-all": "npm install --prefix server && npm install --prefix client",
+    "seed": "npm run --prefix server seed",
+    "server": "npm run --prefix server dev",
+    "client": "npm run --prefix client dev",
+    "start": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
